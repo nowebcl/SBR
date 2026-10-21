@@ -1,36 +1,29 @@
 import React, { useState, useEffect } from 'react';
-import { ChevronLeft, ChevronRight, Home, ArrowRight, Calendar } from 'lucide-react';
-
-interface HeroSliderProps {
-  onExploreProperties: () => void;
-  onScheduleVisit: () => void;
-}
+import { ChevronLeft, ChevronRight, ArrowRight, Sparkles } from 'lucide-react';
+import { Link } from 'react-router-dom';
 
 const slides = [
   {
     id: 1,
-    tag: 'SBR.cl • Servicios, Asesorías y Gestión',
-    title: 'Encuentra el Hogar de tus Sueños en Talca y el Maule',
-    description: 'Propiedades exclusivas en Las Rastras, Huertos de San Miguel, San Clemente y los sectores con mayor plusvalía de la región.',
-    priceText: 'Desde UF 2.800 hasta UF 25.000',
+    tag: 'SBR.cl • Servicios de Bienes Raíces • Maule & Chile',
+    title: 'Más de Dos Décadas Transformando Oportunidades en Patrimonio Activo',
+    description: 'Combinamos rigor técnico, inteligencia de mercado y una visión financiera estratégica respaldada por 20 años de trayectoria.',
+    priceText: 'Tasaciones de Precisión • Compraventa • Inversiones',
     image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80',
-    badge: '15+ Años de Trayectoria'
+    badge: '20+ Años de Respaldo'
   },
   {
     id: 2,
-    tag: 'Pasión por el Cliente • Inversión • Resultado',
-    title: 'Vende o Arrienda tu Propiedad con Gestión Estratégica',
-    description: 'Valorización de bienes raíces, evaluación de inversión y asesoría experta en Talca y la Región del Maule.',
-    priceText: 'Más de 1.250 operaciones concretadas',
+    tag: 'Orígenes Bancarios & Valoración Financiera',
+    title: 'Experiencia Comprobada en Inversión y Gestión Inmobiliaria',
+    description: 'Especialistas en activos residenciales, oficinas corporativas, terrenos comerciales e industriales en Talca y toda la región.',
+    priceText: 'Asesoría Personalizada de Alto Valor',
     image: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80',
-    badge: 'Confianza y Seguridad'
+    badge: 'Líderes en Innovación'
   }
 ];
 
-export const HeroSlider: React.FC<HeroSliderProps> = ({
-  onExploreProperties,
-  onScheduleVisit
-}) => {
+export const HeroSlider: React.FC = () => {
   const [currentSlide, setCurrentSlide] = useState(0);
 
   useEffect(() => {
@@ -57,9 +50,10 @@ export const HeroSlider: React.FC<HeroSliderProps> = ({
           
           {/* Left Column: Text Info */}
           <div className="lg:col-span-7 space-y-3.5 sm:space-y-4">
-            {/* Subtitle Badge */}
+            
+            {/* Tag Badge */}
             <div className="inline-flex items-center space-x-2 bg-sbr-orange-50 border border-sbr-orange/20 px-3 py-1 rounded-full text-xs font-semibold text-sbr-orange">
-              <Home className="w-3.5 h-3.5 text-sbr-orange" />
+              <Sparkles className="w-3.5 h-3.5 text-sbr-orange" />
               <span>{slide.tag}</span>
             </div>
 
@@ -69,37 +63,37 @@ export const HeroSlider: React.FC<HeroSliderProps> = ({
             </h1>
 
             {/* Description */}
-            <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal line-clamp-2 max-w-lg">
+            <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal max-w-lg">
               {slide.description}
             </p>
 
-            {/* Price / Highlight pill */}
-            <div className="flex items-center space-x-2.5 text-xs font-bold text-sbr-blue">
-              <span className="w-2 h-2 rounded-full bg-sbr-blue animate-ping" />
+            {/* Highlights pill */}
+            <div className="flex items-center space-x-2 text-xs font-bold text-slate-700">
+              <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
               <span>{slide.priceText}</span>
             </div>
 
-            {/* CTA Buttons */}
-            <div className="flex flex-wrap items-center gap-3 pt-1">
-              <button
-                onClick={onExploreProperties}
-                className="inline-flex items-center space-x-1.5 bg-sbr-orange hover:bg-sbr-orange-hover text-white px-5 py-2.5 rounded-lg font-bold text-xs sm:text-sm transition-all shadow-md hover:shadow-sbr-orange/30 transform hover:-translate-y-0.5"
+            {/* Action Buttons */}
+            <div className="pt-2 flex flex-wrap gap-3">
+              <Link
+                to="/propiedades"
+                className="inline-flex items-center space-x-1.5 bg-sbr-orange hover:bg-sbr-orange-hover text-white px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all shadow-md hover:shadow-sbr-orange/30 transform hover:-translate-y-0.5"
               >
                 <span>Explorar Propiedades</span>
                 <ArrowRight className="w-3.5 h-3.5" />
-              </button>
+              </Link>
 
-              <button
-                onClick={onScheduleVisit}
-                className="inline-flex items-center space-x-1.5 bg-white hover:bg-slate-50 text-slate-800 border border-slate-300 px-4.5 py-2.5 rounded-lg font-bold text-xs sm:text-sm transition-all shadow-xs hover:border-sbr-blue"
+              <Link
+                to="/nosotros"
+                className="inline-flex items-center space-x-1.5 bg-white hover:bg-slate-50 text-slate-800 border border-slate-300 px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all shadow-xs hover:border-sbr-blue"
               >
-                <Calendar className="w-3.5 h-3.5 text-sbr-orange" />
-                <span>Agendar Asesoría</span>
-              </button>
+                <span>Conoce Nuestra Historia</span>
+              </Link>
             </div>
+
           </div>
 
-          {/* Right Column: White Architectural House Image */}
+          {/* Right Column: Hero Image with Controls */}
           <div className="lg:col-span-5 relative">
             <div className="relative rounded-2xl overflow-hidden shadow-lg border-2 border-white bg-white">
               <img
@@ -115,7 +109,7 @@ export const HeroSlider: React.FC<HeroSliderProps> = ({
               </div>
             </div>
 
-            {/* Slider Navigation Controls on bottom-right of image */}
+            {/* Slider Navigation Controls */}
             <div className="flex items-center justify-end space-x-2 mt-3">
               <button
                 onClick={prevSlide}
@@ -146,6 +140,7 @@ export const HeroSlider: React.FC<HeroSliderProps> = ({
                 <ChevronRight className="w-4 h-4" />
               </button>
             </div>
+
           </div>
 
         </div>

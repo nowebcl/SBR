@@ -1,0 +1,171 @@
+Documento de Levantamiento de Requerimientos
+
+Proyecto de Desarrollo Web — SBR.cl
+
+RESPUESTA de SBR.cl
+
+1. Información Corporativa e Identidad de la Empresa
+
+Misión: Maximizar el valor de la inversión inmobiliaria de nuestros clientes, ofreciendo soluciones estratégicas, asesoría comercial integral, y una gestión de compraventa ágil y eficiente, respaldada por el conocimiento de mercados.
+
+Visión: Posicionarnos como la corredora de propiedades líder en innovación y eficiencia del sector, convirtiendo la experiencia de la compraventa mediante tecnología, inteligencia de mercado y altos estándares de negociación personalizada y profesional.
+
+Nuestra Historia y Trayectoria
+
+Mas de Dos Décadas Transformando Oportunidades en Patrimonio Activo
+
+Nuestra historia comenzó hace más de dos décadas con un propósito claro: redefinir la forma en que se abordan los negocios inmobiliarios, combinando rigor técnico, inteligencia de mercado, una visión financiera estratégica.
+
+A lo largo de estos 20 años de trayectoria, hemos consolidado una sólida reputación en el ecosistema inmobiliario e inversionista, pasando de ser consultores especializados en análisis de activos a convertirnos en una plataforma integral de gestión, compraventa, valorización y asesoría en inversiones.
+
+Nuestros orígenes están fundamentados en la precisión. Nacimos en el área bancaria de financiamiento hipotecario y de valorizaciones de propiedades. Entendiendo desde el primer día que el verdadero valor de un inmueble no se limita a su estructura física, sino a su potencial de rentabilidad, plusvalía y liquidez en el tiempo.
+
+A media que el mercado evolucionó, respondimos a la necesidad de nuestros clientes por contar con un aliado estratégico que gestiona todo el ciclo de vida del negocio inmobiliario.
+
+Somos SBR.cl,  Servicios de Bienes Raices,  nuestra experiencia nos avala.
+
+Experiencia Comprobada: Más de 20 años analizando el comportamiento del mercado inmobiliario nos permiten anticipar tendencias, mitigar riesgos y estructurar valorizaciones altamente competitivas.
+
+Soluciones Negocio a Negocio: Adaptamos nuestras estrategias tanto a la escala de inversionistas patrimoniales como a corporaciones que buscan optimizar su activo fijo.
+
+Rigurosidad Técnica y Asesoría Legal: Garantizamos que cada compraventa o proyecto de gestión cuente con una validación jurídica y técnica impecable.
+
+Enfoque en Rentabilidad: Tratamos cada propiedad como lo que es: un activo financiero de alto valor estratégico.
+
+Cobertura Geográfica:
+
+•Somos SBR Servicios de Bienes Raíces.
+
+Operamos activamente en toda la Region del Maule. Desde Ciudad de Talca Chile.
+
+2. Detalle de Servicios
+
+Gestión e Inteligencia Inmobiliaria: Durante dos décadas hemos estudiado los ciclos del mercado, identiﬁcando zonas de alta plusvalía, oportunidades de reconversión y estructuras de adquisición eﬁcientes.
+
+Valorizaciones y Tasaciones de Precisión: Hemos respaldado decisiones operativas y financieras complejas mediante valoraciones rigurosas, sirviendo de soporte clave en negociaciones, procesos legales, créditos hipotecarios y estructuración de portafolios.
+
+Estructuración de Inversiones: Acompañamos a inversionistas pequeños, medianos e institucionales en la creación, optimización y diversificación de sus portafolios inmobiliarios, priorizando siempre la maximización del retorno sobre la inversión y su control de riesgo.
+
+Compraventa y Negociación Estratégica: Integramos un modelo comercial moderno y dinámico para la intermediación de activos, acelerando los tiempos de cierre con total transparencia operativa y resguardo legal.
+
+3. Catálogo Inicial de Propiedades
+
+1.-
+
+https://www.portalinmobiliario.com/MLC-4089146786-cerro-castillo-vina-del-mar-_JM
+
+2.-
+
+https://www.portalinmobiliario.com/MLC-3907640884-oficina-premium-45-m2-3-privados2-banos-esta-arriendo-_JM
+
+3.-
+
+https://www.portalinmobiliario.com/MLC-3907640044-0purtunidad-oficina-nueva-espacio-hacienda-_JM
+
+4.-
+
+https://www.portalinmobiliario.com/MLC-2173243201?matt_tool=94515950&ua=8AGtkRjsvIensH_mhINnBZ070bCgBN2oAT9pIsdTgrFPfxo#origin=share&sid=share&action=whatsapp
+
+5.-
+
+https://www.portalinmobiliario.com/MLC-2173242905-oportunidad-comercial-ruta-5-sur-panguilemo-talca-_JM
+
+FUENTE, Publicaciones  en Portal Inmobiliario:
+
+Material Gráfico e Imágenes
+
+Logotipo Institucional:
+
+[IMAGE]
+
+Formato vectorial (.AI, .EPS, .SVG) o .PNG en alta resolución con fondo transparente.
+
+[IMAGE]
+
+Estilo Visual Asistido (En caso de no contar con fotografías propias):
+
+Si no disponen de imágenes propias en alta calidad, podemos coordinar la selección e integración de material de banco profesional.
+
+Por favor, indíquenos qué estilo o tono visual prefieren proyectar (ej. moderno y corporativo, sobrio y elegante, cercano y familiar, etc.)
+
+Resp. Un diseño limpio, estructurado, con tonos oscuros y neutros de fondo, fotografías impecables y datos cuantitativos destacados, que le diga al visitante en los primeros 3 segundos: "Estás tratando con expertos financieros e inmobiliarios con 20 años de respaldo."
+
+ra una empresa con 20 años de experiencia, enfocada en la rentabilidad de inversiones y con un abanico amplio que va desde el corretaje residencial hasta el industrial y agrícola, el sitio web debe transmitir solidez institucional, dinamismo comercial y sofisticación analítica.
+
+El estilo visual recomendado para este perfil es el "Corporativo Premium & Dark Elegant" (o Corporativo Moderno de Alto Valor).
+
+1. Paleta de Colores Estratégica
+
+Para balancear la tradición con la visión financiera e industrial, la paleta debe transmitir seguridad, prestigio y dinamismo:
+
+Azul Marino Profundo / Azul Noche (Color Dominante - 60%): Transmite autoridad, estabilidad y confianza financiera (esencial para tasaciones e inversiones).
+
+Blanco Roto / Gris Neutro Claro (FONDOS Y LECTURA - 30%): Espacios limpios para que la información técnica y los datos de las propiedades se lean sin esfuerzo.
+
+Acentos Dorados Muted, Bronce o Azul Eléctrico (DETALLES - 10%): Para botones de acción (CTA), métricas destacadas o bordes sutiles. Aporta el toque "premium" sin caer en lo recargado.
+
+2. Estilo Gráfico e Iconografía
+
+Líneas finas y vectoriales: Utiliza iconos técnicos de trazado delgado (stroke line) para representar cada unidad de negocio (un edificio institucional para Comercial, un galpón técnico para Industrial, un brote/hoja estilizada para Agrícola, una gráfica de rendimiento para Inversiones).
+
+Tarjetas Estructuradas (Grid/Card Design): En lugar de un listado simple, organiza las propiedades y áreas de servicio en contenedores limpios con bordes finos, sombras suaves y buen espacio en blanco (padding).
+
+Dashboard de Métricas: Presenta la trayectoria (los 20 años, volumen de tasaciones o áreas transadas) mediante contadores numéricos animados y gráficos minimalistas.
+
+3. Fotografía y Material Visual
+
+Dado que cubren rubros tan diversos, la fotografía es crítica para no generar confusión:
+
+Fotografía de Arquitectura e Industria: Imágenes en alta resolución, con buena iluminación natural, ángulos simétricos y un tratamiento cromático coherente (evita fotos caseras o sin editar).
+
+Imágenes Agrícolas Modernas: Para la sección agrícola, utiliza tomas aéreas con dron que muestren la extensión y la topografía del terreno, proyectando desarrollo técnico más que "campo tradicional".
+
+Fotografía Corporativa Real: Para la sección de trayectoria o equipo, prioriza fotografías reales en lugar de fotos de stock genéricas.
+
+4. Tipografía
+
+Encabezados (Titulares): Una tipografía Serif moderna (ej. Playfair Display o Lora) o una Sans-Serif geométrica de peso pesado (ej. Montserrat o Cinzel) para dar una imagen de prestigio e institución.
+
+Cuerpo de texto: Una tipografía altamente legible y limpia como Inter, Roboto o Plus Jakarta Sans, ideal para fichas técnicas, datos de tasaciones e informes de inversión.
+
+5. Navegación y UI/UX (Experiencia de Usuario)
+
+Buscador/Filtro Inteligente en la Portada (Hero Section): Un módulo central inmediato donde el usuario pueda segmentar por: Operación (Venta/Arriendo) + Rubro (Residencial, Industrial, Comercial, Agrícola) + Ubicación.
+
+Sección de Consultoría de Inversiones Diferenciada: Crea un espacio "VIP" o corporativo para la línea de Gestión de Inversiones, donde se solicite agendar una reunión directa o descargar un dossier técnico.
+
+Integración WhatsApp Business Directa: Botón flotante discreto en la esquina inferior para atención ágil a clientes particulares e inversionistas.
+
+5. Datos de Contacto y Canales de Atención
+
+Teléfonos de Contacto / WhatsApp:
+
++56 9 9299 0961
+
+Correos Electrónicos Corporativos:
+
+CONTACTO@SBR.cl
+
+INVERSIONES@SBR.cl
+
+BITTENCOURT@SBR.cl
+
+Horarios y Días de Atención:
+
+Lunes a Viernes de 9 am a 18 pm
+
+Dirección Oficina:
+
+Calle 2 Norte 4754 Oficina 34 Talca
+
+Region del Maule, Chile.
+
+Enlaces a Redes Sociales (LinkedIn, Instagram, Facebook, etc.): Sin redes sociales
+
+6. Accesos Técnicos (Fase de Despliegue)
+
+[IMAGE]
+
+Saluda Atte. Mauricio Bittencourt Guitart
+
+Broker SBR.cl   /   Servicios Bienes Raíces

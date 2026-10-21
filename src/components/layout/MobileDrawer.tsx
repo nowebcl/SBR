@@ -1,5 +1,6 @@
 import React from 'react';
-import { X, Phone, Mail, MapPin, Calendar, PlusCircle } from 'lucide-react';
+import { X, Phone, Mail, MapPin, User } from 'lucide-react';
+import { Link } from 'react-router-dom';
 
 interface MobileDrawerProps {
   isOpen: boolean;
@@ -10,9 +11,7 @@ interface MobileDrawerProps {
 
 export const MobileDrawer: React.FC<MobileDrawerProps> = ({
   isOpen,
-  onClose,
-  onScheduleVisit,
-  onAddListing
+  onClose
 }) => {
   if (!isOpen) return null;
 
@@ -42,105 +41,68 @@ export const MobileDrawer: React.FC<MobileDrawerProps> = ({
         </div>
 
         {/* Links */}
-        <div className="py-4 px-6 flex flex-col space-y-4 text-base font-medium text-slate-800">
-          <a
-            href="#"
+        <div className="py-4 px-6 flex flex-col space-y-4 text-base font-medium text-slate-800 border-b border-slate-100">
+          <Link
+            to="/"
             onClick={onClose}
-            className="text-sbr-orange hover:text-sbr-orange-hover py-1 transition-colors"
+            className="text-sbr-orange hover:text-sbr-orange-hover py-1 transition-colors font-bold"
           >
             Inicio
-          </a>
-          <a
-            href="#propiedades"
+          </Link>
+          <Link
+            to="/propiedades"
             onClick={onClose}
             className="hover:text-sbr-blue py-1 transition-colors"
           >
             Propiedades
-          </a>
-          <a
-            href="#nosotros"
+          </Link>
+          <Link
+            to="/nosotros"
             onClick={onClose}
             className="hover:text-sbr-blue py-1 transition-colors"
           >
-            Nosotros
-          </a>
-          <a
-            href="#servicios"
+            Quiénes Somos
+          </Link>
+          <Link
+            to="/servicios"
             onClick={onClose}
             className="hover:text-sbr-blue py-1 transition-colors"
           >
             Servicios
-          </a>
-          <a
-            href="#planos"
-            onClick={onClose}
-            className="hover:text-sbr-blue py-1 transition-colors"
-          >
-            Planos y Distribución
-          </a>
-          <a
-            href="#ciudades"
-            onClick={onClose}
-            className="hover:text-sbr-blue py-1 transition-colors"
-          >
-            Zonas Destacadas
-          </a>
-          <a
-            href="#blog"
-            onClick={onClose}
-            className="hover:text-sbr-blue py-1 transition-colors"
-          >
-            Guías & Blog
-          </a>
-          <a
-            href="#contacto"
+          </Link>
+          <Link
+            to="/contacto"
             onClick={onClose}
             className="hover:text-sbr-blue py-1 transition-colors"
           >
             Contacto
-          </a>
+          </Link>
+          <Link
+            to="/admin"
+            onClick={onClose}
+            className="flex items-center space-x-2 text-sbr-orange font-bold py-1 transition-colors"
+          >
+            <User className="w-4 h-4" />
+            <span>Panel Administrador</span>
+          </Link>
         </div>
 
-        {/* Action Buttons */}
-        <div className="p-6 border-t border-slate-100 space-y-3">
-          <button
-            onClick={() => {
-              onClose();
-              onScheduleVisit();
-            }}
-            className="w-full flex items-center justify-center space-x-2 bg-sbr-blue hover:bg-sbr-blue-hover text-white py-2.5 rounded-lg font-semibold text-sm transition-colors shadow"
-          >
-            <Calendar className="w-4 h-4" />
-            <span>Agendar Visita</span>
-          </button>
-
-          <button
-            onClick={() => {
-              onClose();
-              onAddListing();
-            }}
-            className="w-full flex items-center justify-center space-x-2 bg-sbr-orange hover:bg-sbr-orange-hover text-white py-2.5 rounded-lg font-semibold text-sm transition-colors shadow"
-          >
-            <PlusCircle className="w-4 h-4" />
-            <span>Publicar Propiedad</span>
-          </button>
-        </div>
-
-        {/* Contact info bottom */}
-        <div className="mt-auto p-6 bg-slate-50 border-t border-slate-100 text-xs text-slate-600 space-y-3">
+        {/* Contact Info from requirements */}
+        <div className="p-6 space-y-4 text-xs text-slate-600 mt-auto bg-slate-50">
+          <div className="flex items-start space-x-2.5">
+            <MapPin className="w-4 h-4 text-sbr-orange shrink-0 mt-0.5" />
+            <span>Calle 2 Norte 4754 Of. 34, Talca</span>
+          </div>
           <div className="flex items-center space-x-2.5">
             <Phone className="w-4 h-4 text-sbr-orange shrink-0" />
             <span>+56 9 9299 0961</span>
           </div>
           <div className="flex items-center space-x-2.5">
             <Mail className="w-4 h-4 text-sbr-orange shrink-0" />
-            <span>contacto@sbr.cl</span>
-          </div>
-          <div className="flex items-center space-x-2.5">
-            <MapPin className="w-4 h-4 text-sbr-orange shrink-0" />
-            <span>Av. Las Rastras 1240, Talca</span>
+            <span>CONTACTO@SBR.cl</span>
           </div>
         </div>
+
       </div>
     </div>
   );
