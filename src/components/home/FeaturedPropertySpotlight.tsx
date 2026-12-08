@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import { Bed, Bath, Car, Square, ArrowRight, Calendar, Sparkles } from 'lucide-react';
 import { Property } from '../../types';
 
@@ -13,6 +13,14 @@ export const FeaturedPropertySpotlight: React.FC<FeaturedPropertySpotlightProps>
   onScheduleVisit,
   property
 }) => {
+  const [activeIndex, setActiveIndex] = useState(0);
+
+  useEffect(() => {
+    setActiveIndex(0);
+  }, [property.id]);
+
+  const activeImage = property.images[activeIndex] || property.images[0];
+
   return (
     <section className="py-20 lg:py-24 bg-white border-b border-slate-100 overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -74,19 +82,23 @@ export const FeaturedPropertySpotlight: React.FC<FeaturedPropertySpotlightProps>
                 Galería de la Residencia
               </p>
               <div className="grid grid-cols-3 gap-3">
-                {property.images.map((img, idx) => (
-                  <div
+                {property.images.slice(0, 6).map((img, idx) => (
+                  <button
+                    type="button"
                     key={idx}
-                    onClick={() => onQuickView(property)}
-                    className="relative rounded-xl overflow-hidden aspect-[4/3] border-2 border-transparent hover:border-sbr-orange cursor-pointer transition-all shadow-xs group"
+                    onClick={() => setActiveIndex(idx)}
+                    className={`relative rounded-xl overflow-hidden aspect-[4/3] border-2 cursor-pointer transition-all shadow-xs group bg-slate-100 ${
+                      activeIndex === idx ? 'border-sbr-orange ring-2 ring-sbr-orange/30' : 'border-transparent hover:border-sbr-orange/70'
+                    }`}
                   >
                     <img
                       src={img}
                       alt={`Foto ${idx + 1}`}
+                      loading="lazy"
                       className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                     />
-                    <div className="absolute inset-0 bg-slate-950/20 group-hover:bg-transparent transition-colors" />
-                  </div>
+                    <div className="absolute inset-0 bg-slate-950/10 group-hover:bg-transparent transition-colors" />
+                  </button>
                 ))}
               </div>
             </div>
@@ -115,7 +127,7 @@ export const FeaturedPropertySpotlight: React.FC<FeaturedPropertySpotlightProps>
           <div className="lg:col-span-6">
             <div className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-slate-100 cursor-pointer group" onClick={() => onQuickView(property)}>
               <img
-                src={property.images[0]}
+                src={activeImage}
                 alt={property.title}
                 className="w-full h-[360px] sm:h-[460px] object-cover transition-transform duration-700 group-hover:scale-105"
               />

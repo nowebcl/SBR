@@ -25,10 +25,10 @@ export const fallbackProperties: Property[] = [
     },
     images: [
       'https://sbr.noweb.cl/api/files/properties/a19f6h7mhzi4xmb/img_1_d_nq_np_790031_mlc73906925773_012024_f_cerro_castillo_vina_del_mar_edzvj5oq0f.webp',
-      'https://sbr.noweb.cl/api/files/properties/a19f6h7mhzi4xmb/img_2_d_nq_np_734375_mlc73906857823_012024_f_cerro_castillo_vina_del_mar_m6n8m6t0a1.webp',
-      'https://sbr.noweb.cl/api/files/properties/a19f6h7mhzi4xmb/img_3_d_nq_np_971249_mlc73906702523_012024_f_cerro_castillo_vina_del_mar_qfx4yom9i8.webp',
-      'https://sbr.noweb.cl/api/files/properties/a19f6h7mhzi4xmb/img_4_d_nq_np_851618_mlc73906672691_012024_f_cerro_castillo_vina_del_mar_f1hghd1z6w.webp',
-      'https://sbr.noweb.cl/api/files/properties/a19f6h7mhzi4xmb/img_5_d_nq_np_998785_mlc73906857825_012024_f_cerro_castillo_vina_del_mar_aef6d62o2b.webp'
+      'https://sbr.noweb.cl/api/files/properties/a19f6h7mhzi4xmb/img_2_d_nq_np_734375_mlc73906857823_012024_f_cerro_castillo_vina_del_mar_uj23x58q5c.webp',
+      'https://sbr.noweb.cl/api/files/properties/a19f6h7mhzi4xmb/img_3_d_nq_np_971249_mlc73906702523_012024_f_cerro_castillo_vina_del_mar_zj5w3juzaz.webp',
+      'https://sbr.noweb.cl/api/files/properties/a19f6h7mhzi4xmb/img_4_d_nq_np_851618_mlc73906672691_012024_f_cerro_castillo_vina_del_mar_m2sgdjp655.webp',
+      'https://sbr.noweb.cl/api/files/properties/a19f6h7mhzi4xmb/img_5_d_nq_np_998785_mlc73906857825_012024_f_cerro_castillo_vina_del_mar_mng3623w6j.webp'
     ],
     agent: {
       name: 'Mauricio Bittencourt Guitart',
@@ -70,9 +70,11 @@ export const fallbackProperties: Property[] = [
     },
     images: [
       'https://sbr.noweb.cl/api/files/properties/20arevuxbs9wmf6/img_10_d_nq_np_849453_mlc109954302666_042026_o_oficina_premium_45_m2_3_privados2_banos_esta_arriendo_xhrgy9o7f7.webp',
-      'https://sbr.noweb.cl/api/files/properties/20arevuxbs9wmf6/img_1_d_nq_np_2x_952262_mlc109955037218_042026_f_oficina_premium_45_m2_3_privados2_banos_esta_arriendo_f3goyv3q4d.webp',
-      'https://sbr.noweb.cl/api/files/properties/20arevuxbs9wmf6/img_2_d_nq_np_952262_mlc109955037218_042026_o_oficina_premium_45_m2_3_privados2_banos_esta_arriendo_1985g4m80q.webp',
-      'https://sbr.noweb.cl/api/files/properties/20arevuxbs9wmf6/img_3_d_nq_np_2x_739940_mlc110860350325_042026_f_oficina_premium_45_m2_3_privados2_banos_esta_arriendo_5c05t41o3f.webp'
+      'https://sbr.noweb.cl/api/files/properties/20arevuxbs9wmf6/img_1_d_nq_np_2_x_952262_mlc109955037218_042026_f_oficina_premium_45_m2_3_privados2_banos_esta_arrie_mijrye74nc.webp',
+      'https://sbr.noweb.cl/api/files/properties/20arevuxbs9wmf6/img_2_d_nq_np_952262_mlc109955037218_042026_o_oficina_premium_45_m2_3_privados2_banos_esta_arriendo_sozehiej4d.webp',
+      'https://sbr.noweb.cl/api/files/properties/20arevuxbs9wmf6/img_3_d_nq_np_2_x_739940_mlc110860350325_042026_f_oficina_premium_45_m2_3_privados2_banos_esta_arrie_vzy3z5755o.webp',
+      'https://sbr.noweb.cl/api/files/properties/20arevuxbs9wmf6/img_4_d_nq_np_739940_mlc110860350325_042026_o_oficina_premium_45_m2_3_privados2_banos_esta_arriendo_r9mian9te0.webp',
+      'https://sbr.noweb.cl/api/files/properties/20arevuxbs9wmf6/img_5_d_nq_np_2_x_863302_mlc110859460175_042026_f_oficina_premium_45_m2_3_privados2_banos_esta_arrie_r6r0ov6zj1.webp'
     ],
     agent: {
       name: 'Mauricio Bittencourt Guitart',
@@ -114,8 +116,11 @@ export const fallbackProperties: Property[] = [
     },
     images: [
       'https://sbr.noweb.cl/api/files/properties/4jq9iuxlemnnd2l/img_10_d_nq_np_719580_mlc109953868894_042026_o_0purtunidad_oficina_nueva_espacio_hacienda_uugt4epqkx.webp',
-      'https://sbr.noweb.cl/api/files/properties/4jq9iuxlemnnd2l/img_1_d_nq_np_2x_946279_mlc110857848661_042026_f_0purtunidad_oficina_nueva_espacio_hacienda_g1tq2d274y.webp',
-      'https://sbr.noweb.cl/api/files/properties/4jq9iuxlemnnd2l/img_2_d_nq_np_946279_mlc110857848661_042026_o_0purtunidad_oficina_nueva_espacio_hacienda_85v9d5c19p.webp'
+      'https://sbr.noweb.cl/api/files/properties/4jq9iuxlemnnd2l/img_1_d_nq_np_2_x_946279_mlc110857848661_042026_f_0purtunidad_oficina_nueva_espacio_hacienda_yxw8j6crfw.webp',
+      'https://sbr.noweb.cl/api/files/properties/4jq9iuxlemnnd2l/img_2_d_nq_np_946279_mlc110857848661_042026_o_0purtunidad_oficina_nueva_espacio_hacienda_u8wq6ku46p.webp',
+      'https://sbr.noweb.cl/api/files/properties/4jq9iuxlemnnd2l/img_3_d_nq_np_2_x_732818_mlc109953221944_042026_f_0purtunidad_oficina_nueva_espacio_hacienda_uytw30y6sl.webp',
+      'https://sbr.noweb.cl/api/files/properties/4jq9iuxlemnnd2l/img_4_d_nq_np_732818_mlc109953221944_042026_o_0purtunidad_oficina_nueva_espacio_hacienda_9sac7rykhn.webp',
+      'https://sbr.noweb.cl/api/files/properties/4jq9iuxlemnnd2l/img_5_d_nq_np_2_x_710796_mlc109953868898_042026_f_0purtunidad_oficina_nueva_espacio_hacienda_tzs4jxo2dp.webp'
     ],
     agent: {
       name: 'Mauricio Bittencourt Guitart',
@@ -156,8 +161,11 @@ export const fallbackProperties: Property[] = [
     },
     images: [
       'https://sbr.noweb.cl/api/files/properties/c44n5liwdt9dbsu/img_10_d_nq_np_795896_mlc116390480877_082026_o_oportunidad_comercial_1600_m_en_paguilemo_talca_km2tfruyyn.webp',
-      'https://sbr.noweb.cl/api/files/properties/c44n5liwdt9dbsu/img_1_d_nq_np_2x_779023_mlc116391004447_082026_f_oportunidad_comercial_1600_m_en_paguilemo_talca_e3x7k729l5.webp',
-      'https://sbr.noweb.cl/api/files/properties/c44n5liwdt9dbsu/img_3_d_nq_np_2x_661819_mlc116391063501_082026_f_oportunidad_comercial_1600_m_en_paguilemo_talca_45y8b0o27p.webp'
+      'https://sbr.noweb.cl/api/files/properties/c44n5liwdt9dbsu/img_1_d_nq_np_2_x_779023_mlc116391004447_082026_f_oportunidad_comercial_1600_m_en_paguilemo_talca_xzklizdurs.webp',
+      'https://sbr.noweb.cl/api/files/properties/c44n5liwdt9dbsu/img_2_d_nq_np_779023_mlc116391004447_082026_o_oportunidad_comercial_1600_m_en_paguilemo_talca_us2x1t1ay8.webp',
+      'https://sbr.noweb.cl/api/files/properties/c44n5liwdt9dbsu/img_3_d_nq_np_2_x_661819_mlc116391063501_082026_f_oportunidad_comercial_1600_m_en_paguilemo_talca_7mzj15n9v6.webp',
+      'https://sbr.noweb.cl/api/files/properties/c44n5liwdt9dbsu/img_4_d_nq_np_661819_mlc116391063501_082026_o_oportunidad_comercial_1600_m_en_paguilemo_talca_ipcuuiqtrq.webp',
+      'https://sbr.noweb.cl/api/files/properties/c44n5liwdt9dbsu/img_5_d_nq_np_2_x_643870_mlc116390709733_082026_f_oportunidad_comercial_1600_m_en_paguilemo_talca_zbxedevwo5.webp'
     ],
     agent: {
       name: 'Mauricio Bittencourt Guitart',
@@ -198,8 +206,11 @@ export const fallbackProperties: Property[] = [
     },
     images: [
       'https://sbr.noweb.cl/api/files/properties/gnq8dg8bunxs1hp/img_10_d_nq_np_886753_mlc116283090991_082026_o_oportunidad_comercial_ruta_5_sur_panguilemo_talca_8fgfcmw9zn.webp',
-      'https://sbr.noweb.cl/api/files/properties/gnq8dg8bunxs1hp/img_1_d_nq_np_2x_838050_mlc116283090953_082026_f_oportunidad_comercial_ruta_5_sur_panguilemo_talca_j2o6m05e6b.webp',
-      'https://sbr.noweb.cl/api/files/properties/gnq8dg8bunxs1hp/img_3_d_nq_np_2x_778722_mlc114904553738_082026_f_oportunidad_comercial_ruta_5_sur_panguilemo_talca_3y7s2q2v6b.webp'
+      'https://sbr.noweb.cl/api/files/properties/gnq8dg8bunxs1hp/img_1_d_nq_np_2_x_838050_mlc116283090953_082026_f_oportunidad_comercial_ruta_5_sur_panguilemo_talca_r3mv1vi5cy.webp',
+      'https://sbr.noweb.cl/api/files/properties/gnq8dg8bunxs1hp/img_2_d_nq_np_838050_mlc116283090953_082026_o_oportunidad_comercial_ruta_5_sur_panguilemo_talca_chr7e5uwbw.webp',
+      'https://sbr.noweb.cl/api/files/properties/gnq8dg8bunxs1hp/img_3_d_nq_np_2_x_778722_mlc114904553738_082026_f_oportunidad_comercial_ruta_5_sur_panguilemo_talca_zuyv0d2lkf.webp',
+      'https://sbr.noweb.cl/api/files/properties/gnq8dg8bunxs1hp/img_4_d_nq_np_778722_mlc114904553738_082026_o_oportunidad_comercial_ruta_5_sur_panguilemo_talca_2emime27r9.webp',
+      'https://sbr.noweb.cl/api/files/properties/gnq8dg8bunxs1hp/img_5_d_nq_np_2_x_920350_mlc116282945257_082026_f_oportunidad_comercial_ruta_5_sur_panguilemo_talca_0tklz0ytbb.webp'
     ],
     agent: {
       name: 'Mauricio Bittencourt Guitart',
@@ -290,9 +301,14 @@ export function pbPropertyToAppProperty(pbProp: any): Property {
  */
 export async function getLiveProperties(): Promise<{ properties: Property[]; rawPB: PBProperty[] }> {
   try {
-    const records = await pb.collection('properties').getFullList<PBProperty>({
-      sort: '-created'
-    });
+    let records: PBProperty[] = [];
+    try {
+      records = await pb.collection('properties').getFullList<PBProperty>({
+        sort: '-created'
+      });
+    } catch {
+      records = await pb.collection('properties').getFullList<PBProperty>();
+    }
 
     if (records && records.length > 0) {
       const converted = records.map(pbPropertyToAppProperty);

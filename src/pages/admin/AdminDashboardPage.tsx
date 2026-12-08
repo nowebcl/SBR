@@ -38,8 +38,12 @@ export const AdminDashboardPage: React.FC = () => {
     setLoading(true);
     try {
       const [propsRes, msgsRes] = await Promise.all([
-        pb.collection('properties').getFullList<PBProperty>({ sort: '-created' }),
-        pb.collection('contact_messages').getFullList<PBContactMessage>({ sort: '-created' }).catch(() => [])
+        pb.collection('properties').getFullList<PBProperty>({ sort: '-created' }).catch(() =>
+          pb.collection('properties').getFullList<PBProperty>()
+        ),
+        pb.collection('contact_messages').getFullList<PBContactMessage>({ sort: '-created' }).catch(() =>
+          pb.collection('contact_messages').getFullList<PBContactMessage>().catch(() => [])
+        )
       ]);
       setProperties(propsRes || []);
       setMessages(msgsRes || []);
