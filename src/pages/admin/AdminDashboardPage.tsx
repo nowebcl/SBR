@@ -9,7 +9,11 @@ import {
   Search, 
   LogOut, 
   RefreshCw,
-  ExternalLink
+  ExternalLink,
+  BookOpen,
+  ShieldCheck,
+  Image as ImageIcon,
+  CheckCircle2
 } from 'lucide-react';
 import { pb, isAdminAuthenticated, logoutAdmin, PBProperty, PBContactMessage, getPBImageUrl } from '../../lib/pocketbase';
 
@@ -18,7 +22,7 @@ export const AdminDashboardPage: React.FC = () => {
   const [properties, setProperties] = useState<PBProperty[]>([]);
   const [messages, setMessages] = useState<PBContactMessage[]>([]);
   const [loading, setLoading] = useState(true);
-  const [activeTab, setActiveTab] = useState<'properties' | 'messages'>('properties');
+  const [activeTab, setActiveTab] = useState<'properties' | 'messages' | 'guide'>('properties');
   const [searchTerm, setSearchTerm] = useState('');
   const [deletingId, setDeletingId] = useState<string | null>(null);
 
@@ -168,6 +172,17 @@ export const AdminDashboardPage: React.FC = () => {
               }`}
             >
               Mensajes & Consultas ({messages.length})
+            </button>
+            <button
+              onClick={() => setActiveTab('guide')}
+              className={`inline-flex items-center space-x-1.5 px-4 py-2 rounded-lg text-xs font-bold transition-all ${
+                activeTab === 'guide'
+                  ? 'bg-white text-sbr-blue shadow-sm'
+                  : 'text-slate-600 hover:text-slate-900'
+              }`}
+            >
+              <BookOpen className="w-3.5 h-3.5" />
+              <span>Guía de Uso</span>
             </button>
           </div>
 
@@ -391,6 +406,107 @@ export const AdminDashboardPage: React.FC = () => {
                   )}
                 </tbody>
               </table>
+            </div>
+          </div>
+        )}
+
+        {/* Tab 3: Usage Guide for ADMINISTRACIÓN & PUBLICAR PROPIEDAD */}
+        {activeTab === 'guide' && (
+          <div className="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-8 space-y-8">
+            <div className="border-b border-slate-100 pb-4">
+              <span className="text-xs font-bold text-sbr-orange uppercase tracking-wider">Documentación Operativa SBR.cl</span>
+              <h2 className="text-2xl font-extrabold text-slate-900 mt-1">
+                Guía de Uso: Botones Administración y Publicar Propiedad
+              </h2>
+              <p className="text-sm text-slate-600 mt-1">
+                Manual rápido para gestionar el catálogo de propiedades, fotografías y consultas de clientes de manera segura.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+              {/* Administración */}
+              <div className="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-4">
+                <div className="flex items-center space-x-3">
+                  <div className="w-10 h-10 rounded-xl bg-slate-900 text-sbr-orange flex items-center justify-center shrink-0">
+                    <ShieldCheck className="w-5 h-5" />
+                  </div>
+                  <div>
+                    <h3 className="font-extrabold text-slate-900 text-base">1. Botón "Administración"</h3>
+                    <p className="text-xs text-slate-500">Ubicado en la barra de navegación principal y en el pie de página</p>
+                  </div>
+                </div>
+                <p className="text-sm text-slate-600 leading-relaxed">
+                  Es el acceso privado y protegido con usuario y contraseña para el equipo de <strong>SBR.cl</strong>. Desde este panel central puede controlar toda la plataforma:
+                </p>
+                <ul className="space-y-2 text-xs sm:text-sm text-slate-700">
+                  <li className="flex items-start space-x-2">
+                    <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                    <span><strong>Ver métricas:</strong> Total de propiedades publicadas, activos en venta, en arriendo y mensajes recibidos.</span>
+                  </li>
+                  <li className="flex items-start space-x-2">
+                    <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                    <span><strong>Editar propiedades existentes:</strong> Haga clic en el ícono azul de lápiz para abrir la ficha a página completa, cambiar precios, descripción, estado (Disponible / Reservada / Vendida / Arrendada) o fotos.</span>
+                  </li>
+                  <li className="flex items-start space-x-2">
+                    <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                    <span><strong>Eliminar propiedades:</strong> El ícono rojo de papelera solicita confirmación antes de borrar permanentemente un registro.</span>
+                  </li>
+                  <li className="flex items-start space-x-2">
+                    <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                    <span><strong>Revisar consultas:</strong> En la pestaña <em>Mensajes & Consultas</em> se guardan automáticamente todos los formularios enviados desde Contacto, Servicios o Fichas de Propiedades.</span>
+                  </li>
+                </ul>
+              </div>
+
+              {/* Publicar Propiedad */}
+              <div className="p-6 rounded-2xl bg-orange-50/50 border border-orange-200 space-y-4">
+                <div className="flex items-center space-x-3">
+                  <div className="w-10 h-10 rounded-xl bg-sbr-orange text-white flex items-center justify-center shrink-0">
+                    <PlusCircle className="w-5 h-5" />
+                  </div>
+                  <div>
+                    <h3 className="font-extrabold text-slate-900 text-base">2. Botón "Publicar Propiedad"</h3>
+                    <p className="text-xs text-slate-500">Ubicado en la barra superior (TopBar) y dentro del Panel de Control</p>
+                  </div>
+                </div>
+                <p className="text-sm text-slate-600 leading-relaxed">
+                  Es un acceso directo para subir un nuevo inmueble al catálogo oficial de <strong>SBR.cl</strong> en una página completa (sin ventanas emergentes). Si aún no ha iniciado sesión, el sistema le pedirá autenticarse primero por seguridad.
+                </p>
+                <ul className="space-y-2 text-xs sm:text-sm text-slate-700">
+                  <li className="flex items-start space-x-2">
+                    <CheckCircle2 className="w-4 h-4 text-sbr-orange shrink-0 mt-0.5" />
+                    <span><strong>Datos obligatorios:</strong> Título, Operación (Venta o Arriendo), Tipo de Inmueble, Monto/Moneda (UF o CLP), Comuna y Descripción comercial.</span>
+                  </li>
+                  <li className="flex items-start space-x-2">
+                    <CheckCircle2 className="w-4 h-4 text-sbr-orange shrink-0 mt-0.5" />
+                    <span><strong>Fotografías múltiples:</strong> En la columna derecha puede cargar hasta 30 imágenes (JPG, PNG o WEBP) y previsualizarlas antes de guardar.</span>
+                  </li>
+                  <li className="flex items-start space-x-2">
+                    <CheckCircle2 className="w-4 h-4 text-sbr-orange shrink-0 mt-0.5" />
+                    <span><strong>Destacar en portada:</strong> Marque la casilla <em>Destacar en Portada</em> para que aparezca en el módulo principal del inicio.</span>
+                  </li>
+                  <li className="flex items-start space-x-2">
+                    <CheckCircle2 className="w-4 h-4 text-sbr-orange shrink-0 mt-0.5" />
+                    <span><strong>Publicación inmediata:</strong> Al hacer clic en <em>Guardar y Publicar</em>, el inmueble queda guardado en la base de datos y visible al instante en el sitio web.</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            {/* Photography & Security note */}
+            <div className="p-5 rounded-2xl bg-blue-50 border border-blue-200 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+              <div className="flex items-start space-x-3">
+                <ImageIcon className="w-5 h-5 text-sbr-blue shrink-0 mt-0.5" />
+                <div className="text-xs sm:text-sm text-slate-700">
+                  <strong className="text-slate-900">Seguridad de acceso:</strong> Solo los administradores autenticados pueden crear, editar o eliminar propiedades. Los visitantes públicos solo pueden navegar el catálogo y enviar consultas. Al terminar su gestión, utilice siempre el botón <strong>Cerrar Sesión</strong> en la esquina superior derecha.
+                </div>
+              </div>
+              <button
+                onClick={() => navigate('/admin/propiedades/nueva')}
+                className="shrink-0 bg-sbr-orange hover:bg-sbr-orange-hover text-white text-xs font-bold px-4 py-2.5 rounded-xl shadow-sm transition-colors"
+              >
+                Ir a Publicar Propiedad
+              </button>
             </div>
           </div>
         )}

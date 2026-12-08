@@ -14,7 +14,7 @@ export const Footer: React.FC = () => {
               <img
                 src="/logoblanco.png"
                 alt="SBR.cl - Servicios Bienes Raíces"
-                className="h-12 sm:h-14 w-auto object-contain"
+                className="h-16 sm:h-20 w-auto object-contain"
               />
             </Link>
             <p className="text-sbr-orange font-bold text-xs uppercase tracking-wider">

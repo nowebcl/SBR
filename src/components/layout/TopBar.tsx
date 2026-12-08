@@ -53,6 +53,7 @@ export const TopBar: React.FC = () => {
 
           <Link
             to="/admin/propiedades/nueva"
+            title="Acceso directo para administradores: subir una nueva propiedad al catálogo (requiere inicio de sesión)"
             className="inline-flex items-center space-x-1.5 bg-sbr-orange hover:bg-sbr-orange-hover text-white px-3.5 py-1 rounded-lg font-semibold text-xs transition-all shadow-sm transform hover:-translate-y-0.5"
           >
             <PlusCircle className="w-3.5 h-3.5" />

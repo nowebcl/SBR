@@ -36,19 +36,23 @@ export const Navbar: React.FC<NavbarProps> = ({
     <header
       className={`sticky top-0 z-40 w-full transition-all duration-300 ${
         isScrolled
-          ? 'bg-white shadow-md py-2.5'
-          : 'bg-white/95 backdrop-blur-md border-b border-slate-100 py-3.5'
+          ? 'bg-white shadow-md py-2'
+          : 'bg-white/95 backdrop-blur-md border-b border-slate-100 py-3'
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between">
+        <div className="flex items-center justify-between gap-4">
           
           {/* Logo SBR.cl */}
-          <Link to="/" className="flex items-center group">
+          <Link to="/" className="flex items-center group shrink-0">
             <img
               src="/logo.png"
               alt="SBR.cl - Servicios Bienes Raíces"
-              className="h-11 sm:h-13 w-auto object-contain transition-transform group-hover:scale-105"
+              className={`w-auto object-contain transition-all duration-300 group-hover:scale-105 drop-shadow-sm ${
+                isScrolled
+                  ? 'h-14 sm:h-16 lg:h-[74px]'
+                  : 'h-16 sm:h-20 lg:h-[88px]'
+              }`}
             />
           </Link>
 

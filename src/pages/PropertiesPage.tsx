@@ -70,17 +70,17 @@ export const PropertiesPage: React.FC<PropertiesPageProps> = ({
   return (
     <div className="bg-slate-50 min-h-screen">
       {/* Header */}
-      <div className="relative bg-[#0F172A] text-white py-16 lg:py-20 overflow-hidden">
-        <div className="absolute inset-0 bg-[radial-gradient(#1E293B_1px,transparent_1px)] [background-size:24px_24px] opacity-20"></div>
+      <div className="relative bg-gradient-to-r from-sbr-blue-dark via-sbr-blue to-sbr-blue-hover text-white py-16 lg:py-20 overflow-hidden shadow-md">
+        <div className="absolute inset-0 bg-[radial-gradient(rgba(255,255,255,0.18)_1px,transparent_1px)] [background-size:24px_24px] opacity-30"></div>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
-          <div className="inline-flex items-center space-x-2 bg-sbr-orange/20 border border-sbr-orange/40 px-4 py-1.5 rounded-full text-xs font-bold text-sbr-orange uppercase tracking-wider mb-4">
-            <Sparkles className="w-4 h-4 text-sbr-orange" />
+          <div className="inline-flex items-center space-x-2 bg-sbr-orange px-4 py-1.5 rounded-full text-xs font-bold text-white uppercase tracking-wider mb-4 shadow-md">
+            <Sparkles className="w-4 h-4 text-white" />
             <span>Portafolio Oficial SBR.cl</span>
           </div>
-          <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight">
-            Catálogo de <span className="text-sbr-orange">Propiedades</span>
+          <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-white drop-shadow-sm">
+            Catálogo de Propiedades
           </h1>
-          <p className="mt-4 text-base sm:text-lg text-slate-300 max-w-2xl mx-auto">
+          <p className="mt-4 text-base sm:text-lg text-white/90 max-w-2xl mx-auto">
             Explora nuestra cartera exclusiva de activos residenciales, oficinas corporativas y terrenos comerciales en Venta y Arriendo.
           </p>
         </div>

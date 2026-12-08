@@ -200,7 +200,7 @@ export const ServicesPage: React.FC = () => {
           <div className="max-w-3xl mx-auto space-y-8">
             <div className="text-center space-y-2">
               <span className="text-xs font-bold text-sbr-orange uppercase tracking-wider">Atención Personalizada</span>
-              <h3 className="text-3xl font-extrabold text-slate-900">Solicitar Asesoría o Tasación</h3>
+              <h3 className="text-3xl font-extrabold text-slate-900">Solicitar Asesoría o Servicio de Corretaje</h3>
               <p className="text-slate-600 text-sm sm:text-base">
                 Completa el formulario y un especialista de SBR.cl se pondrá en contacto contigo a la brevedad.
               </p>
@@ -256,6 +256,7 @@ export const ServicesPage: React.FC = () => {
                     onChange={(e) => setForm({ ...form, service: e.target.value })}
                     className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-sbr-orange text-sm bg-white"
                   >
+                    <option value="Servicio de Corretaje">Servicio de Corretaje (Venta / Arriendo)</option>
                     <option value="Tasaciones de Precisión">Valorizaciones y Tasaciones de Precisión</option>
                     <option value="Gestión e Inteligencia Inmobiliaria">Gestión e Inteligencia Inmobiliaria</option>
                     <option value="Estructuración de Inversiones">Estructuración de Inversiones</option>

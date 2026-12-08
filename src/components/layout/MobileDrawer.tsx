@@ -30,7 +30,7 @@ export const MobileDrawer: React.FC<MobileDrawerProps> = ({
           <img
             src="/logo.png"
             alt="SBR.cl Logo"
-            className="h-10 w-auto object-contain"
+            className="h-14 w-auto object-contain"
           />
           <button
             onClick={onClose}
