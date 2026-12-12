@@ -37,35 +37,19 @@ export const PropertiesPage: React.FC<PropertiesPageProps> = ({
     setLoading(false);
   };
 
-  const filteredProperties = properties
-    .filter((prop) => {
-      // Operation filter
-      if (selectedOperation !== 'Todos' && prop.operation !== selectedOperation) {
-        return false;
-      }
-      // Type filter
-      if (selectedType !== 'Todos' && prop.propertyType !== selectedType) {
-        return false;
-      }
-      // Comuna filter
-      if (selectedComuna !== 'Todas' && !prop.location.comuna.toLowerCase().includes(selectedComuna.toLowerCase())) {
-        return false;
-      }
-      // Text search
-      if (searchTerm.trim()) {
-        const query = searchTerm.toLowerCase();
-        const matchesTitle = prop.title.toLowerCase().includes(query);
-        const matchesLoc = `${prop.location.address} ${prop.location.comuna} ${prop.location.city}`.toLowerCase().includes(query);
-        const matchesDesc = prop.description.toLowerCase().includes(query);
-        if (!matchesTitle && !matchesLoc && !matchesDesc) return false;
-      }
-      return true;
-    })
-    .sort((a, b) => {
-      if (sortBy === 'price-asc') return a.priceUF - b.priceUF;
-      if (sortBy === 'price-desc') return b.priceUF - a.priceUF;
-      return 0;
-    });
+  // En esta etapa del catálogo, se mantienen todos los botones visibles y la búsqueda se dirige a Todas
+  const handleShowAll = () => {
+    setSelectedOperation('Todos');
+    setSelectedType('Todos');
+    setSelectedComuna('Todas');
+    setSearchTerm('');
+  };
+
+  const filteredProperties = [...properties].sort((a, b) => {
+    if (sortBy === 'price-asc') return a.priceUF - b.priceUF;
+    if (sortBy === 'price-desc') return b.priceUF - a.priceUF;
+    return 0;
+  });
 
   return (
     <div className="bg-slate-50 min-h-screen">
@@ -162,43 +146,44 @@ export const PropertiesPage: React.FC<PropertiesPageProps> = ({
 
           {/* Quick Filter Pills */}
           <div className="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-slate-100 text-xs text-slate-500">
-            <div className="flex items-center space-x-2">
+            <div className="flex flex-wrap items-center gap-2">
               <span className="font-semibold text-slate-700">Filtros rápidos:</span>
               <button
-                onClick={() => { setSelectedOperation('Venta'); }}
-                className={`px-3 py-1 rounded-full border transition-colors ${selectedOperation === 'Venta' ? 'bg-sbr-orange text-white border-sbr-orange font-bold' : 'bg-slate-100 border-slate-200 hover:bg-slate-200'}`}
+                onClick={handleShowAll}
+                className="px-3 py-1 rounded-full border transition-colors bg-sbr-orange text-white border-sbr-orange font-bold"
+              >
+                Todas
+              </button>
+              <button
+                onClick={handleShowAll}
+                className="px-3 py-1 rounded-full border transition-colors bg-slate-100 border-slate-200 hover:bg-sbr-orange hover:text-white hover:border-sbr-orange"
               >
                 Venta
               </button>
               <button
-                onClick={() => { setSelectedOperation('Arriendo'); }}
-                className={`px-3 py-1 rounded-full border transition-colors ${selectedOperation === 'Arriendo' ? 'bg-sbr-orange text-white border-sbr-orange font-bold' : 'bg-slate-100 border-slate-200 hover:bg-slate-200'}`}
+                onClick={handleShowAll}
+                className="px-3 py-1 rounded-full border transition-colors bg-slate-100 border-slate-200 hover:bg-sbr-orange hover:text-white hover:border-sbr-orange"
               >
                 Arriendo
               </button>
               <button
-                onClick={() => { setSelectedType('Oficina'); }}
-                className={`px-3 py-1 rounded-full border transition-colors ${selectedType === 'Oficina' ? 'bg-sbr-blue text-white border-sbr-blue font-bold' : 'bg-slate-100 border-slate-200 hover:bg-slate-200'}`}
+                onClick={handleShowAll}
+                className="px-3 py-1 rounded-full border transition-colors bg-slate-100 border-slate-200 hover:bg-sbr-blue hover:text-white hover:border-sbr-blue"
               >
                 Oficinas
               </button>
               <button
-                onClick={() => { setSelectedType('Parcela'); }}
-                className={`px-3 py-1 rounded-full border transition-colors ${selectedType === 'Parcela' ? 'bg-sbr-blue text-white border-sbr-blue font-bold' : 'bg-slate-100 border-slate-200 hover:bg-slate-200'}`}
+                onClick={handleShowAll}
+                className="px-3 py-1 rounded-full border transition-colors bg-slate-100 border-slate-200 hover:bg-sbr-blue hover:text-white hover:border-sbr-blue"
               >
                 Terrenos
               </button>
               {(selectedOperation !== 'Todos' || selectedType !== 'Todos' || selectedComuna !== 'Todas' || searchTerm) && (
                 <button
-                  onClick={() => {
-                    setSelectedOperation('Todos');
-                    setSelectedType('Todos');
-                    setSelectedComuna('Todas');
-                    setSearchTerm('');
-                  }}
+                  onClick={handleShowAll}
                   className="text-sbr-orange hover:underline font-bold ml-2"
                 >
-                  Limpiar filtros
+                  Ver Todas
                 </button>
               )}
             </div>

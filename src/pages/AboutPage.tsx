@@ -13,8 +13,8 @@ export const AboutPage: React.FC = () => {
       <div className="relative bg-[#0F172A] text-white py-20 lg:py-28 overflow-hidden">
         <div className="absolute inset-0 bg-[radial-gradient(#1E293B_1px,transparent_1px)] [background-size:24px_24px] opacity-20"></div>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
-          <div className="inline-flex items-center space-x-2 bg-sbr-orange/20 border border-sbr-orange/40 px-4 py-1.5 rounded-full text-xs font-bold text-sbr-orange uppercase tracking-wider mb-6">
-            <Award className="w-4 h-4 text-sbr-orange" />
+          <div className="inline-flex items-center space-x-2 bg-sbr-orange px-4 py-1.5 rounded-full text-xs font-bold text-white uppercase tracking-wider mb-6 shadow-md">
+            <Award className="w-4 h-4 text-white" />
             <span>Trayectoria • Respaldo • Precisión Financiera</span>
           </div>
           <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight max-w-4xl mx-auto leading-tight">
@@ -179,7 +179,7 @@ export const AboutPage: React.FC = () => {
               </Link>
               <Link
                 to="/contacto"
-                className="inline-flex items-center justify-center space-x-2 bg-white/10 hover:bg-white/20 text-white border border-white/20 px-6 py-3.5 rounded-xl font-bold text-sm transition-all"
+                className="inline-flex items-center justify-center space-x-2 bg-sbr-blue hover:bg-sbr-blue-hover text-white px-6 py-3.5 rounded-xl font-bold text-sm transition-all shadow-lg"
               >
                 <span>Contactar Asesor</span>
               </Link>

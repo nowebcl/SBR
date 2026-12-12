@@ -44,14 +44,14 @@ export const Navbar: React.FC<NavbarProps> = ({
         <div className="flex items-center justify-between gap-4">
           
           {/* Logo SBR.cl */}
-          <Link to="/" className="flex items-center group shrink-0">
+          <Link to="/" className="flex items-center group shrink-0 py-1">
             <img
               src="/logo.png"
               alt="SBR.cl - Servicios Bienes Raíces"
               className={`w-auto object-contain transition-all duration-300 group-hover:scale-105 drop-shadow-sm ${
                 isScrolled
-                  ? 'h-14 sm:h-16 lg:h-[74px]'
-                  : 'h-16 sm:h-20 lg:h-[88px]'
+                  ? 'h-16 sm:h-20 lg:h-[88px]'
+                  : 'h-20 sm:h-24 lg:h-[108px]'
               }`}
             />
           </Link>

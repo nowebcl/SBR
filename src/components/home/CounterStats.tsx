@@ -31,15 +31,15 @@ export const CounterStats: React.FC = () => {
             </div>
             <div className="text-3xl sm:text-4xl font-extrabold text-white">100%</div>
             <div className="text-xs uppercase font-bold text-slate-400 tracking-wider">Rigor Técnico y Legal</div>
-            <p className="text-[11px] text-slate-500">Validación pericial de cada activo</p>
+            <p className="text-[11px] text-slate-500">Valorizaciones y tasaciones de cada activo</p>
           </div>
 
           <div className="pt-4 lg:pt-0 space-y-1">
             <div className="flex items-center justify-center space-x-2 text-purple-400 mb-2">
               <Users className="w-6 h-6" />
             </div>
-            <div className="text-3xl sm:text-4xl font-extrabold text-white">Maule</div>
-            <div className="text-xs uppercase font-bold text-slate-400 tracking-wider">Talca y Región Central</div>
+            <div className="text-3xl sm:text-4xl font-extrabold text-white">TALCA</div>
+            <div className="text-xs uppercase font-bold text-slate-400 tracking-wider">Región del Maule, CHILE</div>
             <p className="text-[11px] text-slate-500">Operando desde el corazón de Talca</p>
           </div>
 

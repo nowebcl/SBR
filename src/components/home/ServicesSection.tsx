@@ -26,7 +26,7 @@ const services = [
     description: 'Respaldamos decisiones operativas y financieras complejas con valoraciones rigurosas para créditos hipotecarios, particiones y estructuración de portafolios.',
     icon: TrendingUp,
     color: 'bg-orange-50 text-sbr-orange',
-    highlight: 'Tasación Pericial'
+    highlight: 'Valorizaciones y Tasaciones'
   },
   {
     id: 'inversiones',

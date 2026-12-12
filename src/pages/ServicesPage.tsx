@@ -15,7 +15,7 @@ export const ServicesPage: React.FC = () => {
     name: '',
     email: '',
     phone: '',
-    service: 'Tasaciones de Precisión',
+    service: 'Valorizaciones y Tasaciones',
     message: ''
   });
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -38,7 +38,7 @@ export const ServicesPage: React.FC = () => {
     setIsSubmitting(false);
     if (ok) {
       setSubmitted(true);
-      setForm({ name: '', email: '', phone: '', service: 'Tasaciones de Precisión', message: '' });
+      setForm({ name: '', email: '', phone: '', service: 'Valorizaciones y Tasaciones', message: '' });
       setTimeout(() => setSubmitted(false), 6000);
     } else {
       alert('Hubo un inconveniente al enviar su solicitud. Por favor intente nuevamente o contáctenos por WhatsApp.');
@@ -51,15 +51,15 @@ export const ServicesPage: React.FC = () => {
       <div className="relative bg-[#0F172A] text-white py-20 lg:py-28 overflow-hidden">
         <div className="absolute inset-0 bg-[radial-gradient(#1E293B_1px,transparent_1px)] [background-size:24px_24px] opacity-20"></div>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
-          <div className="inline-flex items-center space-x-2 bg-sbr-blue/30 border border-sbr-blue/50 px-4 py-1.5 rounded-full text-xs font-bold text-blue-300 uppercase tracking-wider mb-6">
-            <Briefcase className="w-4 h-4 text-sbr-blue" />
+          <div className="inline-flex items-center space-x-2 bg-sbr-blue px-4 py-1.5 rounded-full text-xs font-bold text-white uppercase tracking-wider mb-6 shadow-md">
+            <Briefcase className="w-4 h-4 text-white" />
             <span>Servicios Profesionales Especializados</span>
           </div>
           <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight max-w-4xl mx-auto leading-tight">
             Nuestros <span className="text-sbr-orange">Servicios</span>
           </h1>
           <p className="mt-6 text-lg sm:text-xl text-slate-300 max-w-3xl mx-auto font-light leading-relaxed">
-            Soluciones integrales de gestión inmobiliaria, tasaciones periciales, estructuración de portafolios e intermediación de activos con más de 20 años de respaldo.
+            Soluciones integrales de gestión inmobiliaria, valorizaciones y tasaciones, estructuración de portafolios e intermediación de activos con más de 20 años de respaldo.
           </p>
         </div>
       </div>
@@ -118,7 +118,7 @@ export const ServicesPage: React.FC = () => {
                 </li>
                 <li className="flex items-center space-x-2">
                   <CheckCircle2 className="w-4 h-4 text-sbr-blue shrink-0" />
-                  <span>Informes periciales para particiones y procesos judiciales.</span>
+                  <span>Informes de valorizaciones y tasaciones para particiones y procesos legales.</span>
                 </li>
                 <li className="flex items-center space-x-2">
                   <CheckCircle2 className="w-4 h-4 text-sbr-blue shrink-0" />
@@ -257,7 +257,7 @@ export const ServicesPage: React.FC = () => {
                     className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-sbr-orange text-sm bg-white"
                   >
                     <option value="Servicio de Corretaje">Servicio de Corretaje (Venta / Arriendo)</option>
-                    <option value="Tasaciones de Precisión">Valorizaciones y Tasaciones de Precisión</option>
+                    <option value="Valorizaciones y Tasaciones">Valorizaciones y Tasaciones</option>
                     <option value="Gestión e Inteligencia Inmobiliaria">Gestión e Inteligencia Inmobiliaria</option>
                     <option value="Estructuración de Inversiones">Estructuración de Inversiones</option>
                     <option value="Compraventa y Negociación">Compraventa y Negociación Estratégica</option>

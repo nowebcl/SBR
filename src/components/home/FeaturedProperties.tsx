@@ -18,12 +18,12 @@ export const FeaturedProperties: React.FC<FeaturedPropertiesProps> = ({
 }) => {
   const [activeTab, setActiveTab] = useState<'Todas' | 'Venta' | 'Arriendo' | 'Casa' | 'Departamento'>('Todas');
 
-  const filteredProperties = properties.filter((prop) => {
-    if (activeTab === 'Todas') return true;
-    if (activeTab === 'Venta' || activeTab === 'Arriendo') return prop.operation === activeTab;
-    if (activeTab === 'Casa' || activeTab === 'Departamento') return prop.propertyType === activeTab;
-    return true;
-  });
+  // En esta etapa se mantienen los botones y cualquier selección dirige a Todas
+  const filteredProperties = properties;
+
+  const handleTabClick = () => {
+    setActiveTab('Todas');
+  };
 
   return (
     <section id="propiedades" className="py-20 lg:py-28 bg-white">
@@ -49,7 +49,7 @@ export const FeaturedProperties: React.FC<FeaturedPropertiesProps> = ({
             {(['Todas', 'Venta', 'Arriendo', 'Casa', 'Departamento'] as const).map((tab) => (
               <button
                 key={tab}
-                onClick={() => setActiveTab(tab)}
+                onClick={handleTabClick}
                 className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all ${
                   activeTab === tab
                     ? 'bg-sbr-blue text-white shadow-sm'

@@ -37,8 +37,8 @@ export const ContactPage: React.FC = () => {
       <div className="relative bg-[#0F172A] text-white py-20 lg:py-28 overflow-hidden">
         <div className="absolute inset-0 bg-[radial-gradient(#1E293B_1px,transparent_1px)] [background-size:24px_24px] opacity-20"></div>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
-          <div className="inline-flex items-center space-x-2 bg-sbr-orange/20 border border-sbr-orange/40 px-4 py-1.5 rounded-full text-xs font-bold text-sbr-orange uppercase tracking-wider mb-6">
-            <Phone className="w-4 h-4 text-sbr-orange" />
+          <div className="inline-flex items-center space-x-2 bg-sbr-orange px-4 py-1.5 rounded-full text-xs font-bold text-white uppercase tracking-wider mb-6 shadow-md">
+            <Phone className="w-4 h-4 text-white" />
             <span>Canales de Atención Directa</span>
           </div>
           <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight max-w-4xl mx-auto leading-tight">
@@ -222,7 +222,7 @@ export const ContactPage: React.FC = () => {
                       <option value="Comprar Propiedad">Deseo Comprar una Propiedad</option>
                       <option value="Vender Mi Propiedad">Deseo Vender Mi Propiedad</option>
                       <option value="Arrendar Propiedad">Deseo Arrendar una Propiedad</option>
-                      <option value="Tasación Pericial">Solicitud de Tasación</option>
+                      <option value="Valorizaciones y Tasaciones">Valorizaciones y Tasaciones</option>
                       <option value="Asesoría en Inversión">Estructuración de Inversión</option>
                     </select>
                   </div>

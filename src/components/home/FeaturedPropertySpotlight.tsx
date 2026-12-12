@@ -31,7 +31,7 @@ export const FeaturedPropertySpotlight: React.FC<FeaturedPropertySpotlightProps>
             <div>
               <span className="text-xs font-extrabold uppercase tracking-wider text-sbr-orange bg-sbr-orange-50 px-3 py-1 rounded-md inline-flex items-center space-x-1.5">
                 <Sparkles className="w-3.5 h-3.5 text-sbr-orange" />
-                <span>Propiedad Destacada del Mes • Talca</span>
+                <span>Propiedad Destacada del Mes • {property.location.comuna || 'Viña del Mar'}</span>
               </span>
               <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2 leading-tight">
                 {property.title}

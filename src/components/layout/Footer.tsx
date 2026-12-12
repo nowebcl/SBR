@@ -14,14 +14,14 @@ export const Footer: React.FC = () => {
               <img
                 src="/logoblanco.png"
                 alt="SBR.cl - Servicios Bienes Raíces"
-                className="h-16 sm:h-20 w-auto object-contain"
+                className="h-20 sm:h-24 w-auto object-contain drop-shadow-sm"
               />
             </Link>
             <p className="text-sbr-orange font-bold text-xs uppercase tracking-wider">
               Servicios de Bienes Raíces • Más de 20 Años
             </p>
             <p className="text-slate-400 text-sm leading-relaxed max-w-sm">
-              Especialistas en valoración de activos, compraventa estratégica, tasaciones periciales y asesoría en inversiones en Talca, la Región del Maule y todo Chile.
+              Especialistas en valoración de activos, compraventa estratégica, valorizaciones y tasaciones y asesoría en inversiones en Talca, la Región del Maule y todo Chile.
             </p>
 
             <div className="space-y-2.5 text-xs sm:text-sm text-slate-300">
